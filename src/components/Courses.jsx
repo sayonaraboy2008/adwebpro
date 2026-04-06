@@ -43,7 +43,7 @@ const CourseCard = ({ title, description, icon: Icon, features, delay }) => (
 
 export default function Courses() {
   return (
-    <div className="section" style={{ background: '#03030a', position: 'relative' }}>
+    <div id="courses" className="section" style={{ background: '#03030a', position: 'relative' }}>
       {/* Background glow */}
       <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', width: '60vw', height: '60vw', background: 'radial-gradient(circle, rgba(138, 43, 226, 0.05) 0%, transparent 60%)', filter: 'blur(60px)', pointerEvents: 'none' }} />
 

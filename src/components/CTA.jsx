@@ -114,7 +114,7 @@ export default function CTA() {
 
   return (
     <>
-      <div className="section" style={{ position: 'relative', minHeight: '80vh' }}>
+      <div id="register" className="section" style={{ position: 'relative', minHeight: '80vh' }}>
         {/* Background elements */}
         <div style={{ position: 'absolute', top: 0, right: '10%', width: '300px', height: '300px', background: 'var(--accent-cyan)', filter: 'blur(150px)', opacity: 0.15, pointerEvents: 'none' }} />
         <div style={{ position: 'absolute', bottom: 0, left: '10%', width: '400px', height: '400px', background: 'var(--accent-purple)', filter: 'blur(200px)', opacity: 0.15, pointerEvents: 'none' }} />
