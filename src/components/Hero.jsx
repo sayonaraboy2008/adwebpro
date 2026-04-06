@@ -120,7 +120,7 @@ export default function Hero() {
                 color: 'var(--accent-cyan)',
                 boxShadow: 'none'
               }}
-              onClick={() => document.getElementById('courses')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => window.open('https://t.me/sayonaraboy2008', '_blank')}
             >
               Batafsil Ma'lumot
             </button>
