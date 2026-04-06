@@ -17,7 +17,7 @@ export default function CTA() {
 
     const cleanPhone = phone.replace(/[\s-()]/g, '');
     const phoneRegex = /^\+998\d{9}$/;
-    
+
     if (!phoneRegex.test(cleanPhone)) {
       setMessage("❌ Noto'g'ri raqam! Iltimos, +998 bilan boshlanuvchi O'zbekiston raqamini kiriting (masalan: +998 90 123 45 67)");
       return;
@@ -56,26 +56,26 @@ export default function CTA() {
 
       // --- ADVANCED DEVICE DETECTION ---
       const ua = navigator.userAgent;
-      
+
       let os = "Noma'lum OS";
       if (ua.indexOf("Win") !== -1) os = "Windows";
       else if (ua.indexOf("Mac") !== -1) os = "MacOS";
       else if (ua.indexOf("Linux") !== -1) os = "Linux";
       else if (ua.indexOf("Android") !== -1) os = "Android";
       else if (ua.indexOf("like Mac") !== -1) os = "iOS";
-      
+
       let browser = "Noma'lum brauzer";
       if (ua.indexOf("Chrome") !== -1) browser = "Chrome";
       else if (ua.indexOf("Safari") !== -1) browser = "Safari";
       else if (ua.indexOf("Firefox") !== -1) browser = "Firefox";
       else if (ua.indexOf("Opera") !== -1 || ua.indexOf("OPR") !== -1) browser = "Opera";
       else if (ua.indexOf("Edge") !== -1) browser = "Edge";
-      
+
       let model = "Batafsil noma'lum";
       if (/Android(.*?);\s(.*?)\sBuild/i.test(ua)) {
-         model = ua.match(/Android(.*?);\s(.*?)\sBuild/i)[2];
+        model = ua.match(/Android(.*?);\s(.*?)\sBuild/i)[2];
       } else if (/iPhone|iPad|iPod/.test(ua)) {
-         model = ua.match(/iPhone|iPad|iPod/)[0];
+        model = ua.match(/iPhone|iPad|iPod/)[0];
       }
 
       const connection = navigator.connection ? navigator.connection.effectiveType : "Noma'lum";
@@ -195,7 +195,7 @@ export default function CTA() {
             </form>
 
             <div style={{ marginTop: '40px', fontSize: '0.9rem', color: 'rgba(255,255,255,0.4)' }}>
-              📍 Manzil: Toshkent sh., IT Park hududi | 📞 +998 (99) 123-45-67
+              📍 Manzil: Chust sh., Chustiy ko'cha 35-uy, 1-son texnikum hududi | 📞 +998 (93) 305-35-08
             </div>
           </motion.div>
         </div>
