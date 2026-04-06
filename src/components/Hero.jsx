@@ -105,8 +105,8 @@ export default function Hero() {
             transition={{ delay: 1.1, duration: 0.5 }}
             className="hero-buttons"
           >
-            <button 
-              className="btn-primary" 
+            <button
+              className="btn-primary"
               style={{ padding: '18px 48px', fontSize: '1.2rem' }}
               onClick={() => document.getElementById('register')?.scrollIntoView({ behavior: 'smooth' })}
             >
@@ -120,7 +120,7 @@ export default function Hero() {
                 color: 'var(--accent-cyan)',
                 boxShadow: 'none'
               }}
-              onClick={() => window.open('https://t.me/sayonaraboy2008', '_blank')}
+              onClick={() => window.open('https://t.me/chustitservice', '_blank')}
             >
               Batafsil Ma'lumot
             </button>
